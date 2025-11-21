@@ -1,0 +1,92 @@
+div {
+  border: 10px solid darkcyan;
+  margin: 10px;
+  width: 150px;
+  height: 150px;
+}
+
+#red {
+  background-color: red;
+}
+
+#green {
+  background-color: green;
+}
+
+#blue {
+  background-color: blue;
+}
+
+#orange {
+  background-color: orange;
+}
+
+#purple {
+  background-color: purple;
+}
+
+#brown {
+  background-color: brown;
+}
+
+/* START BELOW THIS LINE */
+#red{
+    transition: width 3s;
+}
+#red:hover{
+    width: 300px;
+}
+#green{
+    transition: transform 2s;
+    transition-delay: 1s;
+}
+#green:hover{
+    transform: rotate(360deg);
+    background-color: yellow;
+}
+@keyframes expand{
+    0%{width: 150px; }
+    50%{width:450px}
+    100%{width: 150px;}
+}
+#blue{
+    animation: expand 8s forwards;
+}
+#orange{
+    transition: transform 5s ;
+    transition-timing-function:cubic-bezier(1.75, 1, 0.15, 0.021) ;
+}
+#orange:hover{
+    transform: rotate(1080deg);
+}
+#purple{
+    border-radius: 0%;
+    animation: circle 4s forwards;
+}
+@keyframes circle{
+    0%{border-radius: 0%;} 
+    100%{border-radius: 50%; }
+}
+#brown{
+    animation-name:  bmove  ;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+@keyframes bmove{
+    
+  25% {
+    transform: translateX(200px);
+  }
+
+  50% {
+    transform: translateX(200px) translateY(-200px) rotateX(180deg);
+  }
+    75%{
+        transform: translateX(200px);
+    }
+}
+
+
+
+
+
